@@ -1,5 +1,29 @@
 [
   {
+    "meetup": "Noviembre 2026",
+    "key": "2026_11",
+    "title": "Meetup </2026>",
+    "date": "2026-11-26",
+    "talks": [
+      {
+        "title": "QA en tiempos de IA: Devs como First Responders",
+        "speakers": ["oriana_lopez", "teodora_melo"],
+        "description": "Con herramientas como Claude Code y agentes autónomos, la velocidad para generar código se disparó, pero esto no siempre se traduce en software de calidad. Los agentes escupen código que “parece funcionar”, con bordes frágiles y flaky tests. En esta charla veremos cómo repensar la calidad.",
+        "youtube_id": "SI3mohKLSOs",
+        "youtube_timestamp": 1965,
+        "slides_link": "https://drive.google.com/file/d/1s0NPScF2Hlr41Xb8G5fgowOAmikudY39/view?usp=sharing"
+      },
+      {
+        "title": "Old Man Yelling To The Clouds",
+        "speakers": ["fernando_martinez"],
+        "description": "A un viejo lo hacen ante todo sus opiniones. Éste tiene opiniones sobre los agentes. Nadie se las pidió pero las va a compartir igual. Con más preguntas que respuestas, Fernando nos va a pintar su visión del panorama actual y qué estan haciendo en Sinaptia al respecto.",
+        "youtube_id": "SI3mohKLSOs",
+        "youtube_timestamp": 5797,
+        "slides_link": "https://f-3r.github.io/rubysur-20261126/#1"
+      }
+    ]
+  },
+  {
     "meetup": "Octubre 2026",
     "key": "2026_10",
     "title": "Roundhouse y Lightnings",
@@ -7,7 +31,7 @@
     "talks": [
       {
         "title": "Roundhouse y el futuro de Ruby",
-        "speaker": "ignacio_morales",
+        "speakers": ["ignacio_morales"],
         "description": "¿Pueden Spinel y Roundhouse ser la respuesta de la comunidad Ruby a las migraciones a otros lenguajes? En Fudo exploramos migrar una app interna e Ignacio Morales no va a contar cómo fue su experiencia.",
         "youtube_id": "SSDiMmBJhus",
         "youtube_timestamp": 1779,
@@ -47,7 +71,7 @@
     "talks": [
       {
         "title": "¿La IA viene por nosotros? Del pánico a la era de la orquestación y el nuevo ingenio",
-        "speaker": "ignacio_flores",
+        "speakers": ["ignacio_flores"],
         "description": [
           "¿El uso masivo de la inteligencia artificial nos está haciendo menos ingeniosos al resolver problemas en segundos, o simplemente cambió el lugar donde ponemos nuestro esfuerzo intelectual?",
           "Lejos de posturas apocalípticas o soluciones mágicas, en esta charla analizaremos con datos empíricos la paradoja de la velocidad, el impacto dispar entre perfiles junior y senior, y el nacimiento de los repositorios gobernados por agentes (AGENTS.md). Además, exploraremos cómo esta transformación derriba barreras y democratiza el pensamiento computacional para perfiles de producto, diseño y negocio.",
@@ -59,7 +83,7 @@
       },
       {
         "title": "Mutation Testing en Ruby: ¿vale la pena?",
-        "speaker": "nazareno_moresco",
+        "speakers": ["nazareno_moresco"],
         "description": [
           "Una suite de tests en verde no siempre significa que el comportamiento importante esté especificado. En esta charla veremos qué es mutation testing, cómo funciona en Ruby con herramientas como Mutant y, sobre todo, cuándo vale la pena incorporarlo.",
           "Vamos a explorar el mecanismo por dentro —desde los cambios sobre el AST hasta la ejecución de la suite— y sus trade-offs: calidad, casos límite, reglas de seguridad, tiempo de ejecución y complejidad operativa. Cerraremos con una reflexión: si la IA va a escribir cada vez más código, el espacio interesante no estará solo en generar más “skills”, sino en construir herramientas de metacódigo que verifiquen, restrinjan y expliquen ese código."
@@ -78,7 +102,7 @@
     "talks": [
       {
         "title": "Teuton: Test de Infraestructura",
-        "speaker": "david_vargas_ruiz",
+        "speakers": ["david_vargas_ruiz"],
         "description": [
           "Teuton es una gema Ruby que se empezó a desarrollar hace más de 10 años para solucionar el problema de automatizar la evaluación de los trabajos realizados por los alumnos en sus dispositivos.",
           "Empezamos con un pequeño script y poco a poco el proyecto fue creciendo y evolucionando mientras mejorábamos nuestro conocimiento del lenguaje. Al final, creamos una gema \"Test de infraestructura\".",
@@ -91,7 +115,7 @@
       },
       {
         "title": "Lo que Aprendí por Construir un Servidor de Videojuegos con Ractors!",
-        "speaker": "miles_georgi",
+        "speakers": ["miles_georgi"],
         "description": "Miles va a hablar de ractors y concurrencia en Ruby! Compartiendo las cosas interesantes que aprendió y las epifanías que llegaron por las malas al hacer un servidor de videojuegos con mucho uso de ractors. Vamos a hablar sobre las restricciones, deseos para el futuro de ractos, y preguntas para decidir si ractors tienen sentido para tu proyecto y equipo.",
         "youtube_id": "JW4T3cTyG5A",
         "youtube_timestamp": 3940,
@@ -107,7 +131,7 @@
     "talks": [
       {
         "title": "El costo de ser único",
-        "speaker": "santiago_merlo",
+        "speakers": ["santiago_merlo"],
         "description": "Elegir una primary key parece una decisión pequeña, pero puede afectar el rendimiento, el tamaño de los índices, las relaciones entre tablas y la escalabilidad de toda una aplicación. En esta charla vamos a explorar qué diferencias existen entre usar un id numérico, un UUID como primary key o una estrategia híbrida con id interno y uid público en aplicaciones desarrolladas con Ruby on Rails y PostgreSQL. Analizaremos las ventajas, desventajas y costos ocultos de cada alternativa, incluyendo el impacto de UUID v4 y UUID v7 en las inserciones, los índices B-tree, las foreign keys, el almacenamiento y las consultas.",
         "youtube_id": "nMSQk7ikh7c",
         "youtube_timestamp": 2235,
@@ -115,7 +139,7 @@
       },
       {
         "title": "Ay! Ahí hay AI!",
-        "speaker": "patricio_mac_adden",
+        "speakers": ["patricio_mac_adden"],
         "description": "En el último año explotaron los coding agents y el vibe coding. Que podemos hacer para que mas o menos hagan lo que nosotros queremos? (spoiler: nunca lo van a hacer). Y que tiene que ver con Ruby/Rails? Ya lo vas a entender...",
         "youtube_id": "nMSQk7ikh7c",
         "youtube_timestamp": 5042,
@@ -131,14 +155,14 @@
     "talks": [
       {
         "title": "Indispensable: What Human Programmers Can Learn from Human Computers",
-        "speaker": "alan-ridlehoover",
+        "speakers": ["alan-ridlehoover"],
         "description": "Code used to be something we cultivated by hand. Now machines write it for us, and a quarter of a million tech workers have been laid off in less than a year. If you've been quietly grieving your relationship with code, you're not alone. And you're not the first. In 1958, NASA began replacing its human computers with IBM mainframes. Three women from the segregated West Area Computing Unit — Dorothy Vaughan, Mary Jackson, and Katherine Johnson — made themselves indispensable to the mission anyway. Each chose a different strategy: retool, transform, or specify. Now it's our turn as Rubyists. The mission is still here. The role is not. This talk borrows their strategies, with gratitude, for the transition we're living through now — and shows how to stay indispensable.",
         "youtube_id": "0J_5jfOtUzo",
         "youtube_timestamp": 445
       },
       {
         "title": "Defying Gravity: Teaching AI to Write Better Ruby",
-        "speaker": "fito-von-zastrow",
+        "speakers": ["fito-von-zastrow"],
         "description": "Code reviews got slower after we introduced AI into our Ruby on Rails monolith. AI-generated code was making the legacy problems worse, not better. Technical debt, fat controllers, tests coupled to implementation. AI reproduced all of it, faster than ever. It's as if legacy code has gravity. In this talk, you’ll learn the concrete techniques we use in production: how to specify what you want, how to provide architectural guidance to agents, and how to use skills to put guardrails in place so feature work incrementally improves the codebase instead of reinforcing legacy patterns. Leave with everything you need to defy Legacy Gravity.",
         "youtube_id": "0J_5jfOtUzo",
         "youtube_timestamp": 2762
@@ -153,7 +177,7 @@
     "talks": [
       {
         "title": "Vacas, Rails y Blockchain",
-        "speaker": "ignacio_cesarani",
+        "speakers": ["ignacio_cesarani"],
         "description": "La charla va a tratar sobre un proyecto final de ingeniería informática desarrollado para firmar certificados de bovinos en blockchain. Principalmente explicando la integración de las tecnologías, la gema eth, y mostrar el proyecto para que el público tenga contexto de a qué se debe el lado técnico.",
         "youtube_id": "MKF4ZstPauw",
         "youtube_timestamp": 1067,
@@ -161,7 +185,7 @@
       },
       {
         "title": "De Heroku a Kamal: crónica de una migración",
-        "speaker": "fernando_silva_jacquier",
+        "speakers": ["fernando_silva_jacquier"],
         "description": "Crónica de la migración de una app Rails multi-tenant de Heroku a un VPS con Kamal, asistida por IA.",
         "youtube_id": "MKF4ZstPauw",
         "youtube_timestamp": 3822,
@@ -177,7 +201,7 @@
     "talks": [
       {
         "title": "PWAs en Rails",
-        "speaker": "juan_vasquez",
+        "speakers": ["juan_vasquez"],
         "description": "Vamos a ver cómo usar el soporte nativo de PWA en Rails (a partir de Rails 7.2) para hacer tu app instalable, con offline y estrategias de caché.",
         "youtube_id": "ppxalpIKpGg",
         "youtube_timestamp": 665,
@@ -185,7 +209,7 @@
       },
       {
         "title": "Dibujando el mundo con Ruby: mapas, datos y posibilidades",
-        "speaker": "german_alberto_gimenez_silva",
+        "speakers": ["german_alberto_gimenez_silva"],
         "description": "Vamos a aprender sobre la gema ruby-libgd, capas gis y map_view, y sobre desarrollo en general.",
         "youtube_id": "ppxalpIKpGg",
         "youtube_timestamp": 3464,
@@ -202,7 +226,7 @@
     "talks": [
       {
         "title": "Warnings en Ruby: NO LOS IGNORES!!!",
-        "speaker": "ariel_juodziukynas",
+        "speakers": ["ariel_juodziukynas"],
         "description": "Los warnings no están para molestar. Vamos a explorar qué nos quiere decir Ruby, cómo configurarlo correctamente y cómo nos ayuda a mejorar el código y a hacer upgrades.",
         "youtube_id": "IJRtU7XlZwM",
         "youtube_timestamp": 1250,
@@ -232,7 +256,7 @@
     "talks": [
       {
         "title": "Código expresivo: el valor de poder decir lo mismo de muchas maneras",
-        "speaker": "fernando_silva_jacquier",
+        "speakers": ["fernando_silva_jacquier"],
         "description": "Un problema de consumo de memoria en producción es el punto de partida de lo que casi fue una charla sobre performance.\nEn el camino, luego de explorar otros problemas causados por lo idiomático, se convirtió en una charla sobre el valor de la expresividad.\nVamos a ver porque vale la pena escribir código como se nos cante, o incluso de muchas maneras en paralelo.\nTodo esto para cerrar con los recursos que nos permiten elegir la correcta.",
         "youtube_id": "rk4xLTUtNgc",
         "youtube_timestamp": 1305,
@@ -291,7 +315,7 @@
     "talks": [
       {
         "title": "Invalid byte sequence in UTF-8 😅",
-        "speaker": "rosa_gutierrez",
+        "speakers": ["rosa_gutierrez"],
         "description": "Si llevas un tiempo picando código en Ruby, casi seguro que te has topado con este error alguna vez, o con otros errores relacionados con string encoding. Y si has hecho código que muestra user input, igual de repente te han salido un montón de ��� donde esperabas texto normal. Según tu experiencia, puede que no tengas muy claro por qué pasan estas cosas o cómo arreglarlas. En esta charla vamos a meternos a fondo en el mundo de las strings, desde ASCII hasta Unicode y cómo se guardan y manejan en Ruby.",
         "description_highlighted": "Si llevas un tiempo picando código en Ruby, casi seguro que te has topado con este error alguna vez, o con otros errores relacionados con string encoding. Y si has hecho código que muestra user input, igual de repente te han salido un montón de ��� donde esperabas texto normal. Según tu experiencia, puede que no tengas muy claro por qué pasan estas cosas o cómo arreglarlas. En esta charla vamos a meternos a fondo en el mundo de las strings, desde ASCII hasta Unicode y cómo se guardan y manejan en Ruby.",
         "youtube_link": "https://www.youtube.com/watch?v=7yDIkOMFsYk",
@@ -301,7 +325,7 @@
       },
       {
         "title": "De Útiles a Peligrosos: El Lado Oscuro de los Callbacks",
-        "speaker": "francisco_de_grandis",
+        "speakers": ["francisco_de_grandis"],
         "description": "Los callbacks de Rails son poderosos… hasta que se acumulan durante años. En esta charla voy a compartir las lecciones que aprendí trabajando en un monolito enorme, con mucha historia, donde lo que solían ser operaciones simples se transformaron en transacciones que tardaban varios minutos. Vamos a recorrer cómo identificamos los síntomas, descubrimos los verdaderos cuellos de botella y abordamos el problema paso a paso, sin romper todo en el camino.",
         "description_highlighted": "Los callbacks de Rails son poderosos… hasta que se acumulan durante años. En esta charla voy a compartir las lecciones que aprendí trabajando en un monolito enorme, con mucha historia, donde lo que solían ser operaciones simples se transformaron en transacciones que tardaban varios minutos. Vamos a recorrer cómo identificamos los síntomas, descubrimos los verdaderos cuellos de botella y abordamos el problema paso a paso, sin romper todo en el camino.",
         "youtube_link": "https://www.youtube.com/watch?v=7yDIkOMFsYk",
@@ -326,7 +350,7 @@
     "talks": [
       {
         "title": "Algo sobre agentes",
-        "speaker": "fernando_martinez",
+        "speakers": ["fernando_martinez"],
         "description_highlighted": "¿Qué es un agente? ¿Cuánta magia se necesita para darle vida a uno? ¿Necesitamos un modelo super inteligente? ¿Lo podremos correr local? ¿Sirve para algo? Vamos a ver si Fernando se las arregla para responder alguna de estas preguntas y otras que se les ocurran a ustedes.",
         "description": "¿Qué es un agente? ¿Cuánta magia se necesita para darle vida a uno? ¿Necesitamos un modelo super inteligente? ¿Lo podremos correr local? ¿Sirve para algo? Vamos a ver si Fernando se las arregla para responder alguna de estas preguntas y otras que se les ocurran a ustedes.",
         "youtube_link": "https://www.youtube.com/watch?v=-JNN1OL_PWI",
@@ -336,7 +360,7 @@
       },
       {
         "title": "Rompiendo el monolito: Rails API + Vite || Next.js",
-        "speaker": "nicolas_navarro",
+        "speakers": ["nicolas_navarro"],
         "description": "En esta charla vamos a salir del clásico monolito de Rails y ver cómo levantar una API REST desacoplada, conectarla con Vite y entender cuándo conviene usar NextJS. Hablaremos de CSR, SSR, DX y buenas prácticas para elegir el stack correcto según tu proyecto. ¡Todo con ejemplos claros, código real y la menor cantidad de lágrimas posibles!",
         "description_highlighted": "En esta charla vamos a salir del clásico monolito de Rails y ver cómo levantar una API REST desacoplada, conectarla con Vite y entender cuándo conviene usar NextJS. Hablaremos de CSR, SSR, DX y buenas prácticas para elegir el stack correcto según tu proyecto. ¡Todo con ejemplos claros, código real y la menor cantidad de lágrimas posibles!",
         "youtube_link": "https://www.youtube.com/watch?v=-JNN1OL_PWI",
@@ -361,7 +385,7 @@
     "talks": [
       {
         "title": "Intro to M2M Authentication",
-        "speaker": "aysan_hodson",
+        "speakers": ["aysan_hodson"],
         "description": "Esta charla va a ser en inglés. Aysan nos va a contar sobre cómo configurar autenticación de máquina a máquina usando tokens y auth0 en una aplicación Rails.",
         "description_highlighted": "Esta charla va a ser en inglés. Aysan nos va a contar sobre cómo configurar autenticación de máquina a máquina usando tokens y auth0 en una aplicación Rails.",
         "youtube_link": "https://www.youtube.com/watch?v=XmhFSrHY1gc",
@@ -371,7 +395,7 @@
       },
       {
         "title": "Scaling Business Logic in Rails with Interactors",
-        "speaker": "simon_r_murcia",
+        "speakers": ["simon_r_murcia"],
         "description_highlighted": "Simón nos va a explicar qué son los interactors, cómo organizar lógica de negocio con ellos, cuándo usarlos, y un ejemplo real de cómo los usó.",
         "description": "Simón nos va a explicar qué son los interactors, cómo organizar lógica de negocio con ellos, cuándo usarlos, y un ejemplo real de cómo los usó.",
         "youtube_link": "https://www.youtube.com/watch?v=XmhFSrHY1gc",
@@ -397,7 +421,7 @@
     "talks": [
       {
         "title": "Tree structures in Rails",
-        "speaker": "patricio_mac_adden",
+        "speakers": ["patricio_mac_adden"],
         "description_highlighted": "En esta charla vamos a analizar diferentes implementaciones de tree structures en Rails y comparar un aspecto muy interesante como es la performance.",
         "description": "En esta charla vamos a analizar diferentes implementaciones de tree structures en Rails y comparar un aspecto muy interesante como es la performance.",
         "youtube_link": "https://www.youtube.com/watch?v=xbMH6Dsg0DI",
@@ -407,7 +431,7 @@
       },
       {
         "title": "Arquitectura y Diseño con Rails",
-        "speaker": "ivan_etchart",
+        "speakers": ["ivan_etchart"],
         "description": "Un análisis de la arquitectura típica una aplicación de Rails y cuáles son los  principales desafíos que enfrentamos a medida que evoluciona, en aspectos de modificabilidad y performance.",
         "description_highlighted": "Un análisis de la arquitectura típica una aplicación de Rails y cuáles son los  principales desafíos que enfrentamos a medida que evoluciona, en aspectos de modificabilidad y performance.",
         "youtube_link": "https://www.youtube.com/watch?v=xbMH6Dsg0DI",
@@ -428,7 +452,7 @@
     "talks": [
       {
         "title": "What is Testing?",
-        "speaker": "jason_swett",
+        "speakers": ["jason_swett"],
         "description_highlighted": "Jason es el host de uno de los podcast de ruby más populares: Code with Jason",
         "description": "Jason es el host de uno de los podcast de ruby más populares: Code with Jason.\n\nEn esta sesión charlamos sobre testing, qué es, distintas preguntas, ténicas para testear eficientemente, y más.",
         "youtube_link": "https://www.youtube.com/watch?v=i0pwQoR1VgM",
@@ -436,7 +460,7 @@
       },
       {
         "title": "When Business meets Technology. The Digital Transformation of a Company",
-        "speaker": "sebastian_buffo_sempe",
+        "speakers": ["sebastian_buffo_sempe"],
         "description_highlighted": "Vamos a explorar una premisa fundamental (aunque no siempre aplicada): la tecnología debe adaptarse al negocio, y no al revés. Será una conversación honesta y práctica, basada en experiencias reales, uno exitoso y otro no tanto, ideal para quienes toman decisiones tecnológicas, lideran productos o simplemente quieren entender mejor cómo alinear tech y negocio de forma estratégica.",
         "description": "Vamos a explorar una premisa fundamental (aunque no siempre aplicada): la tecnología debe adaptarse al negocio, y no al revés. Será una conversación honesta y práctica, basada en experiencias reales, uno exitoso y otro no tanto, ideal para quienes toman decisiones tecnológicas, lideran productos o simplemente quieren entender mejor cómo alinear tech y negocio de forma estratégica."
       }
@@ -451,7 +475,7 @@
     "talks": [
       {
         "title": "Multi-tenancy en Rails: De 0 a SaaS con acts_as_tenant",
-        "speaker": "santiago_diaz",
+        "speakers": ["santiago_diaz"],
         "description_highlighted": "¿Alguna vez te preguntaste cómo se manejan miles de tiendas en una sola aplicación? En esta charla, exploraremos cómo implementar multi-tenancy en Rails usando acts_as_tenant. Veremos cómo transformar una aplicación monolítica en una plataforma SaaS escalable. Compartiremos experiencias reales y mejores prácticas en la implementación de multi-tenancy en una plataforma de e-commerce.",
         "description": "¿Alguna vez te preguntaste cómo se manejan miles de tiendas en una sola aplicación? En esta charla, exploraremos cómo implementar multi-tenancy en Rails usando acts_as_tenant. Veremos cómo transformar una aplicación monolítica en una plataforma SaaS escalable. Compartiremos experiencias reales y mejores prácticas en la implementación de multi-tenancy en una plataforma de e-commerce.",
         "youtube_link": "https://www.youtube.com/watch?v=6SNnDvneIMw",
@@ -461,7 +485,7 @@
       },
       {
         "title": "Service Objects en Rails",
-        "speaker": "fernando_silva_jacquier",
+        "speakers": ["fernando_silva_jacquier"],
         "description_highlighted": "Fer nos va a contar por qué se critica tanto el patrón de Service Objects en Rails… y por qué, a pesar de las críticas, sigue siendo una herramienta válida para encapsular lógica de negocio. También vamos a ver ejemplos concretos y algunas convenciones útiles para aplicarlo de forma efectiva sin perder la cabeza.",
         "description": "Fer nos va a contar por qué se critica tanto el patrón de Service Objects en Rails… y por qué, a pesar de las críticas, sigue siendo una herramienta válida para encapsular lógica de negocio. También vamos a ver ejemplos concretos y algunas convenciones útiles para aplicarlo de forma efectiva sin perder la cabeza.",
         "youtube_link": "https://www.youtube.com/watch?v=6SNnDvneIMw",
@@ -479,7 +503,7 @@
     "talks": [
       {
         "title": "De cero contexto a full upgrade: cómo actualizar una app ajena",
-        "speaker": "gaston_ginestet",
+        "speakers": ["gaston_ginestet"],
         "description_highlighted": "Qué pasa si de un día para el otro te piden actualizar una aplicación que no conocés? Qué hacés? Por dónde empezás? Cómo podés hacer para actualizar una aplicación sin romper nada en el camino? <strong>Gastón Ginestet</strong> nos va a contar su experiencia en este arduo trabajo.",
         "description": "Qué pasa si de un día para el otro te piden actualizar una aplicación que no conocés? Qué hacés? Por dónde empezás? Cómo podés hacer para actualizar una aplicación sin romper nada en el camino? Gastón Ginestet nos va a contar su experiencia en este arduo trabajo.",
         "youtube_link": "https://www.youtube.com/watch?v=dc9D9NeDJLk",
@@ -489,7 +513,7 @@
       },
       {
         "title": "Zeit-what? Autoloading en ruby",
-        "speaker": "joaquin_vicente",
+        "speakers": ["joaquin_vicente"],
         "description_highlighted": "¿Qué es el autoloading y con qué se come? Esta charla nos va a presentar un tema que suele aparecer solo, cada vez se habla de upgrades. <strong>Joaquín Vicente</strong> nos va a contar qué es y como podemos sacar provecho de este feature, tanto dentro, como fuera de Rails, que diferencias hay entre los modos classic y zeitwerk, y cuales son los problemas comunes a la hora de actualizar a Rails 7",
         "description": "¿Qué es el autoloading y con qué se come? Esta charla nos va a presentar un tema que suele aparecer solo, cada vez se habla de upgrades. Joaquín Vicente nos va a contar qué es y como podemos sacar provecho de este feature, tanto dentro, como fuera de Rails, que diferencias hay entre los modos classic y zeitwerk, y cuales son los problemas comunes a la hora de actualizar a Rails 7",
         "youtube_link": "https://www.youtube.com/watch?v=dc9D9NeDJLk",
@@ -507,7 +531,7 @@
     "talks": [
       {
         "title": "Implementando 11 APIs en Rails sin volverse loco",
-        "speaker": "jaime_zuberbuhler",
+        "speakers": ["jaime_zuberbuhler"],
         "description_highlighted": "En la primera charla, <strong>Jaime Zuberbuhler (Co-Founder de MoonyApp)</strong> va a adentrarnos en como implementar adapters y mappers en Rails para interactuar con distintas APIs.",
         "description": "Jaime Zuberbuhler, Co-Founder de MoonyApp, va a adentrarnos en como implementar adapters y mappers en Rails para interactuar con distintas APIs.",
         "youtube_link": "https://www.youtube.com/watch?v=tMxMVAQkBZs",
@@ -517,7 +541,7 @@
       },
       {
         "title": "El Camino de la Instrumentación",
-        "speaker": "patricio_mac_adden",
+        "speakers": ["patricio_mac_adden"],
         "description_highlighted": "Luego, <strong>Patricio Mac Adden (Co-Founder de Sinaptia)</strong> nos comparte sobre Instrumentación y Observabilidad. Vamos a aprender conceptos generales y diferentes formas de implementarla en Rails.",
         "description": "Patricio Mac Adden, Co-Founder de Sinaptia, nos comparte sobre Instrumentación y Observabilidad. Vamos a aprender conceptos generales y diferentes formas de implementarla en Rails.",
         "youtube_link": "https://www.youtube.com/watch?v=tMxMVAQkBZs",
@@ -535,7 +559,7 @@
     "talks": [
       {
         "title": "Testing: Buenas prácticas y performance",
-        "speaker": "joaquin_vicente",
+        "speakers": ["joaquin_vicente"],
         "description_highlighted": "En la segunda charla hablaremos sobre cómo escribir y organizar tests eficientes, equilibrando la calidad del código, la practicidad, y la performance.",
         "description": "Una charla sobre cómo escribir y organizar tests eficientes, equilibrando la calidad del código, la practicidad y la performance. Joaquín compartirá estrategias para optimizar tiempos de ejecución y reducir la complejidad de las pruebas, asegurando una suite de testing confiable para el desarrollo de aplicaciones.",
         "youtube_link": "https://www.youtube.com/watch?v=fZIhFXQb2Sw",
@@ -545,7 +569,7 @@
       },
       {
         "title": "Ruby + IA: de la teoría a la práctica",
-        "speaker": "juan_pablo_balarini",
+        "speakers": ["juan_pablo_balarini"],
         "description_highlighted": "En la primera charla exploraremos el potencial de la inteligencia artificial, desde los conceptos clave hasta ejemplos prácticos en una aplicación de Ruby on Rails. ",
         "description": "Exploraremos el potencial de la inteligencia artificial, desde los conceptos clave hasta ejemplos prácticos en una aplicación de Ruby on Rails.",
         "youtube_link": "https://www.youtube.com/watch?v=4IkPjUdssNI",
@@ -563,7 +587,7 @@
     "talks": [
       {
         "title": "View Components the right way",
-        "speaker": "jorge_leites",
+        "speakers": ["jorge_leites"],
         "description": "Hablará sobre la gema view_component, y dará recomendaciones sobre el uso correcto para conseguir componentes altamente reusables.",
         "youtube_link": "https://www.youtube.com/watch?v=2nZsZ4_lx7w",
         "youtube_id": "2nZsZ4_lx7w",
@@ -579,8 +603,8 @@
     "talks": [
       {
         "title": "Actualizando tu app con Dual Booting",
-        "speaker": "ariel_juodziukynas",
-        "description": "Ariel Juodziukynas es nuestro speaker de la fecha y va a estar contando cómo Actualizar tu aplicación con Dual Booting.\n\nVamos a ver cómo actualizar Ruby, Rails, o cualquier otra gema, usando la técnica de Dual Booting para actualizar nuestras aplicaciones gradualmente y ayudarnos a prepara la app para futuras versiones. Vamos a ver ejemplos y conceptos para luego poder adaptar la técnica a diferentes situaciones.",
+        "speakers": ["ariel_juodziukynas"],
+        "description": "Ariel Juodziukynas es nuestro speakers de[ la fecha ]y va a estar contando cómo Actualizar tu aplicación con Dual Booting.\n\nVamos a ver cómo actualizar Ruby, Rails, o cualquier otra gema, usando la técnica de Dual Booting para actualizar nuestras aplicaciones gradualmente y ayudarnos a prepara la app para futuras versiones. Vamos a ver ejemplos y conceptos para luego poder adaptar la técnica a diferentes situaciones.",
         "youtube_link": "https://www.youtube.com/watch?v=F-CnVCJQLKI",
         "youtube_id": "F-CnVCJQLKI",
         "youtube_timestamp": 1308,
@@ -596,8 +620,8 @@
     "talks": [
       {
         "title": "Refactoring en Ruby: Elevating Code Quality Through Community And Practice",
-        "speaker": "julio_lucero",
-        "description": "Julio Agustin Lucero es nuestro speaker de la fecha y va a estar abordando:\n\nRefactoring en Ruby: Elevating Code Quality Through Community And Practice\n\nUnite a nosotros en esta charla donde exploraremos cómo la programación va más allá de simples líneas de código, convirtiéndose en un proceso colaborativo y creativo. Inspirados por figuras como Kent Beck y DHH, discutiremos la importancia de producir código limpio, mantenible y eficiente.\n\nNos centraremos en el libro \"Refactoring: Ruby Edition\" de Jay Fields, Shane Harvie y Martin Fowler, y cómo ha guiado el desarrollo de muchos programadores junior. Descubre valiosas estrategias y consejos para mejorar tu práctica de programación y llevar tu código al siguiente nivel.",
+        "speakers": ["julio_lucero"],
+        "description": "Julio Agustin Lucero es nuestro speakers de[ la fecha ]y va a estar abordando:\n\nRefactoring en Ruby: Elevating Code Quality Through Community And Practice\n\nUnite a nosotros en esta charla donde exploraremos cómo la programación va más allá de simples líneas de código, convirtiéndose en un proceso colaborativo y creativo. Inspirados por figuras como Kent Beck y DHH, discutiremos la importancia de producir código limpio, mantenible y eficiente.\n\nNos centraremos en el libro \"Refactoring: Ruby Edition\" de Jay Fields, Shane Harvie y Martin Fowler, y cómo ha guiado el desarrollo de muchos programadores junior. Descubre valiosas estrategias y consejos para mejorar tu práctica de programación y llevar tu código al siguiente nivel.",
         "youtube_link": "https://www.youtube.com/watch?v=xU7LBW8tmKI",
         "youtube_id": "xU7LBW8tmKI",
         "slides_link": "https://docs.google.com/presentation/d/1POS1Us6h8Qh1qk_wot9dxE3ZRRxr9QKvFUBOJyC_nZk/edit?usp=sharing"
@@ -612,7 +636,7 @@
     "talks": [
       {
         "title": "Rails - Lo que hay y lo que viene",
-        "speaker": "fernando_silva_jacquier",
+        "speakers": ["fernando_silva_jacquier"],
         "description": "¿Alguna vez has escuchado sobre la nueva versión de Turbo y sus increíbles características de morphing e instant click? Si no es así, ¡no te preocupes! Esta meetup es para vos.\n\n¿Qué puedes esperar de esta charla?\n\nUna demostración en vivo (live coding) de la característica de Turbo que más me fascina: el morphing.\n\nUn vistazo a las próximas novedades en Rails 8.\n\nMás live coding, enfocándonos en una de las características que más expectativas genera: PWA.\n\nMantenerse actualizado es crucial. Rails está en constante evolución, con nuevas funcionalidades y mejoras añadidas regularmente.\n\nSeguir el menú omakase de Rails tiene mucho valor. Está diseñado para ser fácil de usar y permitirte lograr mucho con poco.",
         "youtube_link": "https://www.youtube.com/watch?v=svst2V6kVVA",
         "youtube_id": "svst2V6kVVA",
@@ -628,7 +652,7 @@
     "talks": [
       {
         "title": "Tech Talk: La evolución del asset pipeline",
-        "speaker": "ariel_juodziukynas",
+        "speakers": ["ariel_juodziukynas"],
         "description": "Este 13 de junio Ariel Juodziukynas nos contará sobre el presente, pasado y futuro del Asset Pipeline de Rails. Hará un recorrido sobre la historia de cómo Rails manejó los assets en sus orígenes, con que herramientas contamos hoy y hacia donde nos dirigimos con Rails 8.\n\nHablará también de los patrones y gemas que se fueron usando, con sus pros y los contras, y cuales fueron las razones que motivaron los distintos cambios de cada etapa.",
         "youtube_link": "https://www.youtube.com/watch?v=IroDPuj_b8o",
         "youtube_id": "IroDPuj_b8o",
@@ -644,7 +668,7 @@
     "talks": [
       {
         "title": "Unveiling the power of Hotwire",
-        "speaker": "filipe_mendes",
+        "speakers": ["filipe_mendes"],
         "description": "Vamos a charlar sobre uno de los puntos más atractivos y que que genera discusión en el desarrollo de aplicaciones con Ruby on Rails: Hotwire.\n\nFilipe Mendes va a presentar su charla, titulada “Unveiling the power of Hotwire” donde nos va a mostrar como se está aplicando y cómo sacarle provecho a esta metodología con casos reales.",
         "youtube_link": "https://www.youtube.com/watch?v=zbp_2VqAxDQ&t=69s",
         "youtube_id": "zbp_2VqAxDQ",
@@ -660,7 +684,7 @@
     "talks": [
       {
         "title": "Speed up CI in your Ruby applications",
-        "speaker": "enzo_fabbiani",
+        "speakers": ["enzo_fabbiani"],
         "description": "¿Te gustaría acelerar tus procesos de Integración Continua (CI) en tus aplicaciones Ruby? En esta charla, Enzo Fabbiani, experto en desarrollo de software, compartirá estrategias y mejores prácticas para optimizar tus flujos de CI y mejorar la eficiencia en el desarrollo de tus aplicaciones Ruby. Descubre cómo implementar técnicas efectivas para reducir los tiempos de construcción y despliegue, y aumenta la productividad de tu equipo de desarrollo.",
         "youtube_link": "https://www.youtube.com/watch?v=vRVeNSejGKA",
         "youtube_id": "vRVeNSejGKA",
@@ -668,7 +692,7 @@
       },
       {
         "title": "How to Prepare Your First Meetup Talk",
-        "speaker": "santiago_merlo",
+        "speakers": ["santiago_merlo"],
         "description": "¿Te gustaría compartir tus conocimientos y experiencias en un meetup pero no sabes por dónde empezar? En esta charla, Santiago Merlo, experimentado orador en eventos técnicos, te guiará a través de los pasos claves para preparar y presentar tu primera charla en un meetup. Desde la elección del tema hasta la entrega efectiva, aprenderás técnicas prácticas para cautivar a tu audiencia y dejar una impresión duradera en tu comunidad.",
         "youtube_link": "https://www.youtube.com/watch?v=vRVeNSejGKA&t=1176s",
         "youtube_id": "vRVeNSejGKA",
@@ -684,7 +708,7 @@
     "talks": [
       {
         "title": "Iluminando el Camino: Perspectivas sobre Debugging de un Recién Llegado",
-        "speaker": "fernando_silva_jacquier",
+        "speakers": ["fernando_silva_jacquier"],
         "description": "En esta ocasión, vamos a explorar un tema fundamental en el desarrollo de software: el debugging.\n\nEn la charla \"Iluminando el Camino: Perspectivas sobre Debugging de un Recién Llegado\", nuestro orador, Fernando E. Silva Jacquier, inspirado por el libro \"Are your lights on?\", nos ofrecerá una perspectiva única sobre cómo abordar el debugging como un problema más, brindando herramientas simples pero efectivas para diagnosticar y resolver errores.\n\nLa charla abarcará desde fundamentos teóricos y estrategias prácticas para reducir el alcance de los problemas, a alternativas, que nos ayuden a mejorar el proceso de debugging.",
         "youtube_link": "https://www.youtube.com/watch?v=3qyTOEVSeog",
         "youtube_id": "3qyTOEVSeog",
@@ -700,14 +724,14 @@
     "talks": [
       {
         "title": "Setting up VS Code for Ruby on Rails development",
-        "speaker": "viktor_fonic",
+        "speakers": ["viktor_fonic"],
         "description": "Viktor Fonic viene trabajando hace más de 15 años desarrollando software y a lo largo de su carrera ha usado diferentes IDEs y editores de texto. En los últimos 5 años ha estado usado VS Code.\n\nEn su charla nos va a describir su experiencia customizando el editor para trabajar de manera más eficiente. Nos contará sobre algunas de las extensiones más populares y otras no tan conocidas (como Bust a gem, Custom CSS and JS loader), como hacer macros y configurar los keybindings para realizar acciones con pocos tecleos.",
         "youtube_link": "https://www.youtube.com/watch?v=uKzAT3EtG5s",
         "youtube_id": "uKzAT3EtG5s"
       },
       {
         "title": "IoT con Ruby ¿Es posible?",
-        "speaker": "santiago_merlo",
+        "speakers": ["santiago_merlo"],
         "description": "En la segunda charla, junto a Santiago Merlo vamos a explorar cómo se lleva Ruby con IoT en la Raspberry Pi. Veremos algunos ejemplos básicos y charlaremos sobre lo bueno, lo malo y lo no tan bonito de usar Ruby para el Internet de las Cosas. ¿Es realmente práctico o solo es para entusiastas del lenguaje?",
         "youtube_link": "https://www.youtube.com/watch?v=8bZ0Br9Sz1c",
         "youtube_id": "8bZ0Br9Sz1c",
@@ -723,7 +747,7 @@
     "talks": [
       {
         "title": "Formularios con Rails y uso de features nativos de HTML",
-        "speaker": "ariel_juodziukynas",
+        "speakers": ["ariel_juodziukynas"],
         "description": "Contaremos con Ariel Juodziukynas que estará dando una charla sobre Rails y el uso de features \"\"mágicas\"\" relacionadas a formularios que no mucha gente usa/conoce.",
         "youtube_link": "https://www.youtube.com/watch?v=cVysEUIxYMc",
         "youtube_id": "cVysEUIxYMc",
@@ -739,7 +763,7 @@
     "talks": [
       {
         "title": "Design Patterns",
-        "speaker": "claudio_kerekes",
+        "speakers": ["claudio_kerekes"],
         "description": "Directo desde Bogotá, Claudio Kerekes nos brindará una charla sobre Design Patterns. Luego de la presentación, habrá un espacio para seguir hablando del tema y hacer networking 😉"
       }
     ]
